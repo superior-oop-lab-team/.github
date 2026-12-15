@@ -7,8 +7,8 @@
 <rect x="45" y="55" width="700" height="305" rx="22" fill="#fff" fill-opacity=".55" stroke="#fff" stroke-opacity=".95" stroke-width="1.5"/>
 <rect x="80" y="86" width="56" height="6" rx="3" fill="#2563eb" />
 <text x="76" y="172" font-size="72" font-weight="800" fill="url(#nm)" class="n">PaperCraft</text>
-<text x="80" y="220" font-size="27" font-weight="600" fill="#0f172a" >Give us the data. Get a designed paper.</text>
-<text x="80" y="258" font-size="18" font-weight="400" fill="#334155" >Online examination paper generator built with Python Streamlit</text>
+<text x="80" y="220" font-size="27" font-weight="600" fill="#0f172a" >Exam papers and professional CVs, in minutes.</text>
+<text x="80" y="258" font-size="18" font-weight="400" fill="#334155" >Paper Generator + CV Generator, built with Python Streamlit</text>
 <text x="80" y="336" font-size="15" font-weight="600" fill="#2563eb" >OOP Lab Project  •  BS Artificial Intelligence  •  Superior University</text>
 <g class="p">
 <rect x="818" y="48" width="290" height="330" rx="3" fill="#94a3b8" fill-opacity=".4"/>
