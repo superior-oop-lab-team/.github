@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/superior-oop-lab-team/.github/main/profile/banner.svg" alt="PaperCraft: exam papers and professional CVs, in minutes" width="100%">
+  <img src="https://raw.githubusercontent.com/superior-oop-lab-team/.github/main/profile/banner.svg?v=2" alt="PaperCraft: exam papers and professional CVs, in minutes" width="100%">
 </p>
 
 ## About
@@ -30,6 +30,9 @@ Build a clean, professional CV that recruiters actually read.
 - **Member:** [@alygill3-hub](https://github.com/alygill3-hub) — Developer
 - **Member:** Ruman Arshad ([@ruman-arshad](https://github.com/ruman-arshad)) — Developer
 
+## Project Timeline
+- **8 December 2026** — Team organization and project repository created.
+- **15 December 2026** — Week 1 completed: PaperCraft landing page (Paper Generator + CV Generator home screen) with output screenshot, in the [oop-lab-project](https://github.com/superior-oop-lab-team/oop-lab-project) repository.
 
 ## Built With
 **Python** · **Streamlit** · **HTML** · **CSS** · **JavaScript** · **Lucide Icons**
